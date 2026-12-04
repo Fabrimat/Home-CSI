@@ -84,7 +84,7 @@ The server builds a token → node-id registry once at startup from
 `config.nodes`. If two configured nodes derive the same device token -- which
 can only happen if they were (accidentally or otherwise) given the same
 `psk` -- the server refuses to start, naming both offending node ids.
-`firmware/tools/provision.py` already prevents this by construction when
+`firmware/esp32-csi-node/tools/provision.py` already prevents this by construction when
 generating PSKs, but a hand-edited `config.yaml` has no such guarantee, and a
 shared PSK is catastrophic under this protocol's nonce construction
 (`docs/protocol.md` section 4) regardless of which transport carries it.
